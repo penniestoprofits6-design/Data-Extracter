@@ -1,0 +1,362 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Dark Theme Scrollbar */
+.dark ::-webkit-scrollbar-track {
+  background: #2d3748;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #718096;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+/* Sepia Theme Styles */
+.sepia {
+  --sepia-bg: #fbf5e5;
+  --sepia-bg-alt: #f0e6d0;
+  --sepia-bg-alt-2: #e6dabd;
+  --sepia-bg-blur: rgba(240, 230, 208, 0.8);
+  --sepia-text: #4e342e;
+  --sepia-text-muted: #6d4c41;
+  --sepia-border: #c5b39c;
+  --sepia-primary: #795548;
+  --sepia-primary-hover: #5d4037;
+  --sepia-green: #558b2f;
+  --sepia-green-bg: #e6f0d9;
+  --sepia-green-text: #33691e;
+  --sepia-green-border: #7cb342;
+  --sepia-red-bg: #ffcdd2;
+  --sepia-red-text: #c62828;
+  --sepia-red-border: #e57373;
+  --sepia-blue-bg-light: #e3e0f3;
+  --sepia-blue-text-light: #5d4037;
+}
+
+.sepia img {
+  filter: sepia(0.6) brightness(0.9) contrast(1.1);
+}
+
+.sepia ::-webkit-scrollbar-track {
+  background: var(--sepia-bg-alt);
+}
+
+.sepia ::-webkit-scrollbar-thumb {
+  background: var(--sepia-text-muted);
+}
+
+.sepia ::-webkit-scrollbar-thumb:hover {
+  background: var(--sepia-text);
+}
+
+/* Sepia theme overrides */
+.sepia,
+.sepia body,
+.sepia .bg-gray-50,
+.sepia .dark\:bg-gray-900 {
+  background-color: var(--sepia-bg) !important;
+}
+
+.sepia .bg-white,
+.sepia .bg-gray-100,
+.sepia .dark\:bg-gray-800,
+.sepia .dark\:bg-gray-700 {
+  background-color: var(--sepia-bg-alt) !important;
+}
+
+.sepia .hover\:bg-gray-50:hover,
+.sepia .dark\:hover\:bg-gray-700\/50:hover,
+.sepia .hover\:bg-gray-100:hover,
+.sepia .dark\:hover\:bg-gray-700:hover,
+.sepia .hover\:bg-gray-200:hover,
+.sepia .dark\:hover\:bg-gray-600:hover {
+  background-color: var(--sepia-bg-alt-2) !important;
+}
+
+.sepia .bg-white\/80,
+.sepia .dark\:bg-gray-900\/80 {
+  background-color: var(--sepia-bg-blur) !important;
+}
+
+.sepia .text-gray-900,
+.sepia .dark\:text-white,
+.sepia .text-gray-800,
+.sepia .text-gray-700,
+.sepia .dark\:text-gray-200 {
+  color: var(--sepia-text) !important;
+}
+
+.sepia .text-gray-600,
+.sepia .dark\:text-gray-300,
+.sepia .text-gray-500,
+.sepia .dark\:text-gray-400 {
+  color: var(--sepia-text-muted) !important;
+}
+
+.sepia .border-gray-200,
+.sepia .dark\:border-gray-700,
+.sepia .border-gray-300,
+.sepia .dark\:border-gray-600,
+.sepia .divide-gray-200,
+.sepia .dark\:divide-gray-700 {
+  border-color: var(--sepia-border) !important;
+}
+
+/* Primary color overrides for sepia */
+.sepia .text-blue-600,
+.sepia .dark\:text-blue-500,
+.sepia .dark\:text-blue-400 {
+  color: var(--sepia-primary) !important;
+}
+
+.sepia .hover\:text-blue-600:hover,
+.sepia .dark\:hover\:text-blue-400:hover {
+  color: var(--sepia-text) !important;
+}
+
+.sepia .bg-blue-600 {
+  background-color: var(--sepia-primary) !important;
+  color: var(--sepia-bg) !important;
+}
+
+.sepia .bg-blue-600:hover {
+  background-color: var(--sepia-primary-hover) !important;
+}
+
+.sepia .bg-blue-50,
+.sepia .dark\:bg-blue-900\/20 {
+  background-color: var(--sepia-blue-bg-light) !important;
+}
+
+.sepia .bg-blue-100,
+.sepia .dark\:bg-blue-900\/50 {
+  background-color: var(--sepia-blue-bg-light) !important;
+}
+
+.sepia .text-blue-700,
+.sepia .dark\:text-blue-300 {
+  color: var(--sepia-blue-text-light) !important;
+}
+
+.sepia .bg-green-600 {
+  background-color: var(--sepia-green) !important;
+}
+
+.sepia .bg-green-100 {
+  background-color: var(--sepia-green-bg) !important;
+}
+
+.sepia .text-green-700 {
+  color: var(--sepia-green-text) !important;
+}
+
+.sepia .text-green-500 {
+  color: var(--sepia-green) !important;
+}
+
+.sepia .border-green-500 {
+  border-color: var(--sepia-green-border) !important;
+}
+
+.sepia .bg-red-100,
+.sepia .dark\:bg-red-900\/30 {
+  background-color: var(--sepia-red-bg) !important;
+}
+
+.sepia .text-red-700,
+.sepia .dark\:text-red-300 {
+  color: var(--sepia-red-text) !important;
+}
+
+.sepia .border-red-400,
+.sepia .dark\:border-red-600 {
+  border-color: var(--sepia-red-border) !important;
+}
+
+.sepia .ring-black {
+  --tw-ring-color: var(--sepia-border) !important;
+}
+
+/* Loading animation */
+.loading-dots {
+  display: inline-block;
+}
+
+.loading-dots::after {
+  content: '';
+  animation: dots 1.5s steps(5, end) infinite;
+}
+
+@keyframes dots {
+  0%, 20% { content: ''; }
+  40% { content: '.'; }
+  60% { content: '..'; }
+  80%, 100% { content: '...'; }
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    transform: translateY(20px); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateY(0); 
+    opacity: 1; 
+  }
+}
+
+@keyframes bounceIn {
+  0% { 
+    transform: scale(0.3); 
+    opacity: 0; 
+  }
+  50% { 
+    transform: scale(1.05); 
+  }
+  70% { 
+    transform: scale(0.9); 
+  }
+  100% { 
+    transform: scale(1); 
+    opacity: 1; 
+  }
+}
+
+/* Utility classes */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+.animate-bounce-in {
+  animation: bounceIn 0.6s ease-out;
+}
+
+/* Responsive utilities */
+@media (max-width: 640px) {
+  .mobile-hidden {
+    display: none;
+  }
+}
+
+@media (min-width: 641px) {
+  .desktop-hidden {
+    display: none;
+  }
+}
+
+/* Focus styles for accessibility */
+.focus-ring:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Custom button styles */
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200 focus-ring;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-2 px-4 rounded-lg transition-colors duration-200 focus-ring;
+}
+
+.btn-success {
+  @apply bg-green-600 hover:bg-green-700 text-white font-semibold py-2 px-4 rounded-lg transition-colors duration-200 focus-ring;
+}
+
+/* Card styles */
+.card {
+  @apply bg-white dark:bg-gray-800 rounded-lg shadow-soft border border-gray-200 dark:border-gray-700;
+}
+
+.card-hover {
+  @apply hover:shadow-lg transition-shadow duration-200;
+}
+
+/* Form styles */
+.form-input {
+  @apply w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors duration-200;
+}
+
+.form-label {
+  @apply block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1;
+}
+
+/* Table styles */
+.table-container {
+  @apply overflow-x-auto shadow-soft rounded-lg;
+}
+
+.table {
+  @apply min-w-full divide-y divide-gray-200 dark:divide-gray-700;
+}
+
+.table-header {
+  @apply bg-gray-50 dark:bg-gray-700;
+}
+
+.table-header-cell {
+  @apply px-6 py-3 text-left text-xs font-medium text-gray-500 dark:text-gray-300 uppercase tracking-wider;
+}
+
+.table-body {
+  @apply bg-white dark:bg-gray-800 divide-y divide-gray-200 dark:divide-gray-700;
+}
+
+.table-cell {
+  @apply px-6 py-4 whitespace-nowrap text-sm text-gray-900 dark:text-gray-100;
+}
+
+/* Loading spinner */
+.spinner {
+  @apply animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600;
+}
+
+/* Toast notifications */
+.toast {
+  @apply fixed top-4 right-4 z-50 p-4 rounded-lg shadow-lg max-w-sm;
+}
+
+.toast-success {
+  @apply bg-green-100 dark:bg-green-900/30 border border-green-400 dark:border-green-600 text-green-700 dark:text-green-300;
+}
+
+.toast-error {
+  @apply bg-red-100 dark:bg-red-900/30 border border-red-400 dark:border-red-600 text-red-700 dark:text-red-300;
+}
+
+.toast-info {
+  @apply bg-blue-100 dark:bg-blue-900/30 border border-blue-400 dark:border-blue-600 text-blue-700 dark:text-blue-300;
+} 

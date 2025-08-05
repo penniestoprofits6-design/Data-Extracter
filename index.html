@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/masked-icon.svg" color="#3b82f6" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Data Extractor Pro - Extract Data from Files to Google Sheets</title>
+    <meta name="title" content="Data Extractor Pro - Extract Data from Files to Google Sheets" />
+    <meta name="description" content="Powerful AI-powered data extraction tool that extracts structured data from PDFs, images, documents and exports directly to Google Sheets. Free, fast, and secure." />
+    <meta name="keywords" content="data extraction, PDF to spreadsheet, image to data, document processing, Google Sheets, AI data extraction, OCR, file processing" />
+    <meta name="author" content="Data Extractor Pro" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://data-extractor-pro.com/" />
+    <meta property="og:title" content="Data Extractor Pro - Extract Data from Files to Google Sheets" />
+    <meta property="og:description" content="Powerful AI-powered data extraction tool that extracts structured data from PDFs, images, documents and exports directly to Google Sheets." />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:site_name" content="Data Extractor Pro" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://data-extractor-pro.com/" />
+    <meta property="twitter:title" content="Data Extractor Pro - Extract Data from Files to Google Sheets" />
+    <meta property="twitter:description" content="Powerful AI-powered data extraction tool that extracts structured data from PDFs, images, documents and exports directly to Google Sheets." />
+    <meta property="twitter:image" content="/og-image.png" />
+    
+    <!-- Additional Meta Tags -->
+    <meta name="theme-color" content="#3b82f6" />
+    <meta name="msapplication-TileColor" content="#3b82f6" />
+    <meta name="application-name" content="Data Extractor Pro" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Data Extractor Pro" />
+    
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://apis.google.com" />
+    <link rel="preconnect" href="https://www.googleapis.com" />
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Google API -->
+    <script src="https://apis.google.com/js/api.js"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      // Configure Tailwind CSS to use class-based dark mode.
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+    
+
+    
+    <script>
+      // Immediately sets the theme class on the <html> element to prevent FOUC.
+      (function() {
+        try {
+          const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (theme === 'sepia') {
+            document.documentElement.classList.add('sepia');
+          }
+          // No class is needed for the 'light' theme as it's the default.
+        } catch (e) {
+          // Fails silently.
+        }
+      })();
+    </script>
+    
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@^19.1.1",
+        "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+        "react/": "https://esm.sh/react@^19.1.1/",
+        "@google/genai": "https://esm.sh/@google/genai@^1.12.0"
+      }
+    }
+    </script>
+    
+    <link rel="stylesheet" href="/index.css">
+  </head>
+  <body class="bg-gray-50 dark:bg-gray-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Data Extractor Pro",
+      "description": "AI-powered data extraction tool that extracts structured data from files and exports to Google Sheets",
+      "url": "https://data-extractor-pro.com",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Web Browser",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "AI-powered data extraction",
+        "PDF to spreadsheet conversion",
+        "Image to data extraction",
+        "Google Sheets integration",
+        "Multiple file format support"
+      ]
+    }
+    </script>
+  </body>
+</html>

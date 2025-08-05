@@ -1,0 +1,6 @@
+{
+  "name": "Data Extractor Pro",
+  "description": "An intelligent tool to extract structured data from documents like PDFs, DOCX, images and export it seamlessly to Google Sheets.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
